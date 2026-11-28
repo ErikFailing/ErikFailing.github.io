@@ -349,13 +349,17 @@ Brand colors use the brand's own color, lightened (keeping the hue) if needed to
 ## Project themes
 
 Each project, and everything that belongs to it, gets a slight theme in one color of its own, so a
-reader can tell the projects apart at a glance. It's three pieces, always together:
+reader can tell the projects apart at a glance. It's four pieces, always together:
 
 1. **A glow:** a soft light in the project color, with a fainter second light drifted a little in hue
    (where the browser supports relative colors; otherwise the same color).
 2. **A pattern:** a faint background pattern in the project color, fading out before the body text.
 3. **Numbers:** the title number ("#3.2") and the section and table-of-contents numbers use the project
    color instead of green.
+4. **The header bar:** the bar behind the name and the menu takes a whisper of the project color (8% over
+   the canvas), with a hairline edge in it (38%). Everywhere else the bar is the canvas color with a
+   neutral hairline. Either way it's solid, so the glow and the pattern start below it and never run
+   behind the header's text.
 
 **Where it shows, and how strong:**
 
@@ -363,7 +367,7 @@ reader can tell the projects apart at a glance. It's three pieces, always togeth
   Blog page, tag pages) gets the glow from its top-left corner, a fainter one from the bottom-right,
   the pattern fading out from the corner, and a project-colored title number.
 - **Full pages, stronger:** a project's own page and every post in it get the glow and pattern at the
-  top of the page, about 760px deep, plus all the numbers.
+  top of the page, about 760px deep, plus all the numbers and the tinted header bar.
 - **Nowhere else.** List pages, About, the resume and posts outside a project are unchanged. Print is
   unchanged too: the rules are screen-only.
 

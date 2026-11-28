@@ -76,4 +76,11 @@ body:has([data-project-page]) {
 body:has([data-project-page]) .title-number { color: var(--p); }
 body:has([data-project-page]) .numbered-headings .md-content h2::before,
 body:has([data-project-page]) .numbered-headings .toc .inner > ul > li > a::before { color: var(--p); }
+
+/* The header bar on a project's own pages: solid, so the glow and pattern start below it, in a whisper of the
+   project color with an edge in it, so the bar belongs to the theme. Elsewhere it's the plain bar in theme.css. */
+body:has([data-project-page]) .header {
+  background: color-mix(in srgb, var(--p) 8%, var(--theme));
+  border-bottom-color: color-mix(in srgb, var(--p) 38%, var(--theme));
+}
 }

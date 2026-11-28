@@ -116,6 +116,10 @@ code, kbd, samp, pre { font-family: var(--font-mono); }
 
 /* 5. Lists, cards, navigation, tags. Green means "category, state or emphasis"; tags are pills so
    they never read as links. */
+/* The header is a bar in the canvas color with a hairline under it, on every page, so the name and the menu never sit
+   on a project page's glow or pattern. On a project's own pages the bar takes the project's color
+   (assets/css/project-themes.css). */
+.header { background: var(--theme); border-bottom: 1px solid var(--border); }
 .post-entry:hover, .post-entry:focus-within { border-color: var(--blue-line); }
 /* Previous / next under a paginated list, with "Page 2 of 3" centered between them
    (layouts/_partials/page_nav.html). A three-column grid keeps the label centered whether one
